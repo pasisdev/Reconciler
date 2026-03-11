@@ -1,0 +1,12 @@
+# Lazarus/FPC binaries
+lib/
+backup/
+*.ppu
+*.o
+*.exe
+*.lps
+*.compiled
+
+# Excel/Data noise
+~$*.xlsx
+*.bak
